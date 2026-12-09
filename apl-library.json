@@ -1,20 +1,20 @@
 {
-  "name": "colorful",
-  "package": "colorful",
-  "version": "1.0.0",
-  "title": "مكتبة colorful — مكتبة colorful للغة APL للغة APL",
-  "description": "مكتبة colorful للغة APL. كلمات عربية للغة APL تلف حزمة colorful.",
-  "entry": "colorful_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "colorful"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "colorful"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-colorful"
+ "name": "colorful",
+ "package": "colorful",
+ "version": "1.0.0",
+ "title": "مكتبة colorful للغة APL",
+ "description": "مكتبة colorful للغة APL. كلمات عربية للغة APL تلف حزمة colorful.",
+ "entry": "colorful_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "colorful"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "colorful"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-colorful"
 }
