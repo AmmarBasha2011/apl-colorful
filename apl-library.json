@@ -3,7 +3,7 @@
  "package": "colorful",
  "version": "1.0.0",
  "title": "مكتبة colorful للغة APL",
- "description": "مكتبة colorful للغة APL. كلمات عربية للغة APL تلف حزمة colorful.",
+ "description": "تنسيق نصوص الطرفية بأسماء عربية: تحويل RGB إلى أنماط ANSI.",
  "entry": "colorful_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
