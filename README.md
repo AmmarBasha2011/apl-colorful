@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة colorful للغة APL
 
 مكتبة colorful للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `colorful`.
